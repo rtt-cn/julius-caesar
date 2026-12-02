@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<title>Julius Caesar 规则书（中文）</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+body{background-color:slategray}
+div{position:relative;background-color:white;margin:1em auto;box-shadow:1px 1px 8px -2px black}
+p{position:absolute;white-space:pre;margin:0}
+p{font-family:"Source Sans","Noto Sans SC","Microsoft YaHei",sans-serif;font-size:12pt;line-height:1.0em}
+.pdfbar{width:max-content;margin:10px auto;padding:6px 14px;background:#fff;border-radius:6px;box-shadow:0 1px 4px #0004;font-family:"Source Sans","Noto Sans SC","Microsoft YaHei",sans-serif;font-size:14px}
+.pdfbar a{color:#1a5fb4;text-decoration:none}
+/* 打印 / 导出 PDF：每页 765×990pt，一页一个 div，保留页面底图 */
+@page { size: 765pt 990pt; margin: 0; }
+@media print {
+	body { background: white; margin: 0; }
+	div { margin: 0 auto; box-shadow: none; break-after: page; page-break-after: always; }
+	div:last-of-type { break-after: auto; page-break-after: auto; }
+	.pdfbar { display: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="pdfbar"><a href="rules-zh.pdf">下载中文规则 PDF</a> · <a href="rules.html">English rules</a></div>
+
+<div id="page1" style="background-image:url('rules1.jpg');width:765.0pt;height:990.0pt">
+<p style="top:57.2pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:100.7pt;left:278.8pt;font-size:17.1pt"><b><span style="color:#9d0a0e">2.0 游戏回合</span></b></p>
+<p style="top:100.9pt;left:506.2pt;font-size:11.0pt"><b>罗马历法</b></p>
+<p style="top:113.9pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">很少有罗马人在意当时是哪一年，但在意的人会从公元前 754 年罗慕路斯半传说性的建城开始计算年份。因此，内战始于罗马历 705 年（公元前 49 年），尤利乌斯·凯撒遇刺于 710 年（公元前 44 年）。尤利乌斯·凯撒于 709 年（公元前 45 年）制定儒略历。该历法纠正了太阳周期中两个月的误差，并确立闰年制度以保持准确。七月（July）以凯撒之名重新命名。经过对闰年的小幅修订，这仍是今天我们（在西方）使用的历法。</p>
+<p style="top:122.5pt;left:297.5pt;font-size:10.2pt;width:197.5pt;white-space:normal;line-height:1.15em">游戏共有五个“年”，每年分为五个游戏回合。每个游戏回合按以下顺序包含三个阶段。</p>
+<p style="top:185.3pt;left:278.8pt;font-size:12.2pt"><b><span style="color:#9d0a0e">2.1 卡牌阶段</span></b></p>
+<p style="top:199.4pt;left:297.5pt;font-size:11.0pt">牌库共有二十七（27）张牌：</p>
+<p style="top:212.5pt;left:278.8pt;font-size:10.2pt;width:216.2pt;white-space:normal;line-height:1.15em">二十（20）张指挥牌和七（7）张神祇牌。每年开始时洗牌，每位玩家发六（6）张牌。查看手牌并弃掉一（1）张，弃牌不公开。每位玩家在游戏回合开始时背面朝下打出一（1）张牌，然后同时翻开。牌面数值为移动数（旗帜）和征募数（旗杆上的圆点）。移动数较高的玩家本回合为玩家 1。<b>重要：</b>若双方打出的移动数相同，则凯撒为玩家 1。<b>例外：</b>游戏第一回合（705 年）无论打出什么牌，凯撒始终为玩家 1。神祇牌上写有特殊行动。打出神祇牌的玩家为玩家 1。但若双方都打出神祇牌，两张牌都被取消，本游戏回合结束。<b>注意：</b>玩家必须打出一张牌，但可以选择少用移动/征募。指挥点不能留到以后使用。</p>
+<p style="top:280.0pt;left:506.2pt;font-size:11.0pt"><b>胜利</b></p>
+<p style="top:293.0pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">城市胜利点合计 13。庞培开局持有 7 VP，而凯撒只有 1 VP（马西利亚）。罗马、雅典、拜占庭和以弗所为空置。进攻的压力在凯撒一方，否则可能早早落败。</p>
+<p style="top:359.4pt;left:506.2pt;font-size:11.0pt"><b>神祇牌</b></p>
+<p style="top:372.4pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">牌库中有七（7）张神祇牌，以罗马主要神祇命名。这些牌允许执行打破常规的特殊行动。详情见各牌面。</p>
+<p style="top:385.7pt;left:60.0pt;font-size:17.1pt"><b><span style="color:#9d0a0e">1.0 简介</span></b></p>
+<p style="top:407.5pt;left:78.8pt;font-size:10.2pt;width:199.2pt;white-space:normal;line-height:1.15em">《尤利乌斯·凯撒》再现了最著名、最重要的罗马内战（公元前 49–45 年）。玩家分别指挥凯撒或庞培的军团，争夺罗马的未来——共和还是帝制。</p>
+<p style="top:426.8pt;left:506.2pt;font-size:11.0pt"><b>游戏回合示例</b></p>
+<p style="top:441.1pt;left:506.2pt;font-size:9.4pt;width:233.8pt;white-space:normal;line-height:1.15em">•出牌：凯撒 2/1，庞培 2/2。两牌平手（只比较移动数），平手时凯撒为玩家 1。</p>
+<p style="top:466.4pt;left:506.2pt;font-size:9.6pt">•凯撒（玩家 1）：2 次移动，然后 1 次征募</p>
+<p style="top:479.6pt;left:506.2pt;font-size:9.6pt">•庞培（玩家 2）：2 次移动，然后 2 次征募</p>
+<p style="top:492.9pt;left:506.2pt;font-size:9.6pt;width:233.8pt;white-space:normal;line-height:1.15em">•战斗阶段：按玩家 1 选择的顺序结算所有战斗。</p>
+<p style="top:496.5pt;left:60.0pt;font-size:12.2pt"><b><span style="color:#9d0a0e">1.1 玩家</span></b></p>
+<p style="top:510.6pt;left:78.8pt;font-size:10.2pt;width:199.2pt;white-space:normal;line-height:1.15em">本游戏供两名玩家游玩。一名玩家扮演尤利乌斯·凯撒，另一名扮演庞培大帝。</p>
+<p style="top:560.3pt;left:60.0pt;font-size:12.2pt"><b><span style="color:#9d0a0e">1.2 胜利</span></b></p>
+<p style="top:569.6pt;left:278.8pt;font-size:12.2pt"><b><span style="color:#9d0a0e">2.2 指挥阶段</span></b></p>
+<p style="top:574.4pt;left:78.8pt;font-size:10.2pt;width:199.2pt;white-space:normal;line-height:1.15em">游戏分为五（5）年，每年五个游戏回合。每年结束后进行冬季回合（8.0），玩家检查是否有人获胜。每年结束时计算胜利：玩家获得其友方城市价值总和，每击杀一名敌方将领再得 1 胜利点（1 VP）。先达到 10 VP（或更多）者获胜。若第 5 年结束仍无人获胜，VP 较高者获胜；若仍平手，控制罗马者获胜；否则为平局。</p>
+<p style="top:583.7pt;left:297.5pt;font-size:10.2pt;width:197.5pt;white-space:normal;line-height:1.15em">玩家 1 先移动并征募（或执行神祇牌），然后玩家 2 移动并征募。</p>
+<p style="top:612.2pt;left:560.6pt;font-size:11.0pt"><b>移动 3</b></p>
+<p style="top:613.7pt;left:297.5pt;font-size:10.2pt;width:197.5pt;white-space:normal;line-height:1.15em">•移动：每次移动允许一个集群（同一地点内的任意/全部算子）移动一或两座城市；战舰可移动一或两片海域。移动两座城市/海域的算子不能进攻或增援。进入有敌方算子的城市或海域的算子必须停下。详见 6.0。</p>
+<p style="top:639.7pt;left:623.3pt;font-size:11.0pt"><b>征募 2</b></p>
+<p style="top:709.7pt;left:285.0pt;font-size:10.2pt;width:210.0pt;white-space:normal;line-height:1.15em">•征募：每次征募可给一个现有算子增加一（1）级，或从玩家的征募池中选择一个新算子，以 I 级兵力部署到地图上。征募在所有移动完成后进行——本回合不能移动。详见 6.4。</p>
+<p style="top:775.9pt;left:60.0pt;font-size:12.2pt"><b><span style="color:#9d0a0e">1.3 配件</span></b></p>
+<p style="top:790.4pt;left:66.2pt;font-size:11.0pt">•游戏地图</p>
+<p style="top:807.6pt;left:66.2pt;font-size:11.0pt">•63 个算子（31 棕、31 绿、1 蓝）。</p>
+<p style="top:813.4pt;left:278.8pt;font-size:12.2pt"><b><span style="color:#9d0a0e">2.3 战斗阶段</span></b></p>
+<p style="top:824.9pt;left:66.2pt;font-size:11.0pt">•标签贴纸（用于算子）</p>
+<p style="top:827.5pt;left:297.5pt;font-size:10.2pt;width:197.5pt;white-space:normal;line-height:1.15em">战斗在争夺同一城市或海域的敌对算子之间进行。每次只打一场，顺序由玩家 1 决定。详见 7.0。</p>
+<p style="top:842.1pt;left:66.2pt;font-size:11.0pt">•卡牌（27 张）</p>
+<p style="top:859.4pt;left:66.2pt;font-size:11.0pt">•骰子（4 颗）</p>
+<p style="top:859.5pt;left:573.1pt;font-size:15.8pt"><b>指挥</b></p>
+<p style="top:876.6pt;left:66.2pt;font-size:11.0pt">•本规则书</p>
+<p style="top:929.6pt;left:380.1pt;font-size:14.6pt">1</p>
+<p style="top:932.5pt;left:68.8pt;font-size:11.0pt"><b>版权所有 © 2023 Columbia Games, Inc.</b></p>
+<p style="top:932.5pt;left:646.7pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+
+<div id="page2" style="background-image:url('rules2.jpg');width:765.0pt;height:990.0pt">
+<p style="top:57.2pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:100.7pt;left:61.2pt;font-size:17.1pt"><b><span style="color:#9d0a0e">3.0 军队</span></b></p>
+<p style="top:100.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.22 军团</span></b></p>
+<p style="top:100.9pt;left:506.2pt;font-size:11.0pt"><b>标签纸</b></p>
+<p style="top:113.9pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">模切纸上的红色标签用于凯撒（棕褐色算子），赭色标签用于庞培（绿色算子）。克利奥帕特拉的标签贴在蓝色算子上。</p>
+<p style="top:115.4pt;left:356.2pt;font-size:10.2pt;width:138.8pt;white-space:normal;line-height:1.15em">军团以鹰徽标识。左上角有编号，底部有征募城市。军团的战斗评级为 C2、C3 或</p>
+<p style="top:122.5pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">每个算子的正面都必须贴上一张标签。先将每张标签轻轻放好，确认其平直，然后用力按压到算子上。</p>
+<p style="top:168.3pt;left:506.2pt;font-size:11.0pt"><b>战争迷雾</b></p>
+<p style="top:179.1pt;left:80.0pt;font-size:11.0pt"><b></b></p>
+<p style="top:193.9pt;left:80.0pt;font-size:11.0pt">凯撒</p>
+<p style="top:208.6pt;left:80.0pt;font-size:11.0pt">庞培</p>
+<p style="top:223.4pt;left:80.0pt;font-size:11.0pt">克利奥帕特拉 蓝色</p>
+<p style="top:179.1pt;left:133.8pt;font-size:11.0pt"><b>算子</b></p>
+<p style="top:193.9pt;left:133.8pt;font-size:11.0pt">棕褐色</p>
+<p style="top:208.6pt;left:133.8pt;font-size:11.0pt">绿色</p>
+<p style="top:179.1pt;left:185.0pt;font-size:11.0pt"><b>标签</b></p>
+<p style="top:193.9pt;left:185.0pt;font-size:11.0pt">红色</p>
+<p style="top:208.6pt;left:185.0pt;font-size:11.0pt">赭色</p>
+<p style="top:223.4pt;left:185.0pt;font-size:11.0pt">蓝色</p>
+<p style="top:181.3pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">惊喜是本作中激动人心的一环。除战斗时外，处于活动状态的算子都竖立并面向其所有者。这鼓励虚张声势与创新策略，因为玩家无法确定敌方算子的兵力或身份。</p>
+<p style="top:196.4pt;left:282.5pt;font-size:10.2pt;width:212.5pt;white-space:normal;line-height:1.15em">C4，其中老兵军团的评级更高。</p>
+<p style="top:233.3pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.23 辅助部队</span></b></p>
+<p style="top:244.3pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.1 算子数据</span></b></p>
+<p style="top:264.9pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.11 兵力</span></b></p>
+<p style="top:247.7pt;left:356.2pt;font-size:10.2pt;width:138.8pt;white-space:normal;line-height:1.15em">双方各有四（4）个辅助部队，即两个轻步兵（B1）和两个弓箭手（A1）。这些部队可在任意友方城市征募。</p>
+<p style="top:263.4pt;left:506.2pt;font-size:11.0pt"><b><i>骑兵</i></b></p>
+<p style="top:276.4pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">罗马人从未被认为特别擅长骑术，至少在骑兵与贵族之间的联系被放弃之后便是如此。到共和国晚期，骑兵通常由来自 Gallia、Germania、Hispania、Numidia、Syria 和 Thracia 的非罗马骑手组成。凯撒曾用日耳曼骑兵对抗高卢人，也让他们充当其令人畏惧的卫队。</p>
+<p style="top:279.0pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">算子的当前兵力为算子竖立时顶边上的罗马数字。算子的最大兵力可为 IV、III 或 II。兵力决定算子在战斗中投掷几颗六面骰（d6）。兵力为 IV 的算子投 4d6（四颗六面骰）；兵力为 I 的算子投 1d6。战斗中每承受一次命中，就将算子逆时针旋转 90 度，使兵力减少 1 级。侧栏展示了同一算子在兵力 III、II 和 I 时的样子。</p>
+<p style="top:342.0pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.24 骑兵</span></b></p>
+<p style="top:356.5pt;left:356.2pt;font-size:10.2pt;width:138.8pt;white-space:normal;line-height:1.15em">骑兵的评级为 B2 或 B3。与军团一样，他们只能在特定的友方城市征募。这些城市在地图上有相邻的骑兵符号。凯撒</p>
+<p style="top:406.5pt;left:506.2pt;font-size:11.0pt"><b><i>战象</i></b></p>
+<p style="top:419.5pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">庞培有一个战象算子。凯撒的军队中不会有战象，因为他认为战象脆弱且难以预测。</p>
+<p style="top:437.5pt;left:282.5pt;font-size:10.2pt;width:212.5pt;white-space:normal;line-height:1.15em">共有四个（4）骑兵。庞培有三个（3）骑兵，但另有一个战象（7.41）。</p>
+<p style="top:454.3pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.12 战斗评级</span></b></p>
+<p style="top:468.4pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">战斗评级由字母和数字表示，例如 A2 或 B3。字母（先手）决定算子在何时进行战斗行动。所有 A 类算子先行动，然后所有 B 类算子，最后所有 C 类算子。若并列，防守方获得首个战斗行动。数字（火力）表示能造成命中的最大掷骰点数。参见 7.3。</p>
+<p style="top:474.4pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.25 弩炮</span></b></p>
+<p style="top:488.9pt;left:356.9pt;font-size:10.2pt;width:138.1pt;white-space:normal;line-height:1.15em">每位玩家有一个（1）弩炮。其在防御与进攻时的战斗数值不同，参见 7.42。其可在任意友方城市建造。</p>
+<p style="top:579.8pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.26 战舰</span></b></p>
+<p style="top:583.6pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.13 名称</span></b></p>
+<p style="top:594.2pt;left:355.9pt;font-size:10.2pt;width:139.1pt;white-space:normal;line-height:1.15em">玩家有五个（5）战舰，代表双方使用的战船。它们的战斗评级为 D2 或 D3。在海战中，这一“D”评级没有影响，因为所有</p>
+<p style="top:597.7pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">军团上标有城市名称，表示该算子从征募池部署时必须在该城征募。</p>
+<p style="top:628.1pt;left:506.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">兵力等级递减</span></b></p>
+<p style="top:647.4pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.2 算子类型</span></b></p>
+<p style="top:668.0pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.21 将领</span></b></p>
+<p style="top:675.2pt;left:282.5pt;font-size:10.2pt;width:212.5pt;white-space:normal;line-height:1.15em">战舰的评级都相同；不过它们在地面战中很脆弱。战舰必须在友方主要港口建造，地图上以战舰符号标识。</p>
+<p style="top:682.5pt;left:135.0pt;font-size:10.2pt;width:135.0pt;white-space:normal;line-height:1.15em">双方各有三（3）名具名将领：</p>
+<p style="top:705.1pt;left:575.7pt;font-size:11.0pt"><b>兵力 II</b></p>
+<p style="top:705.1pt;left:639.5pt;font-size:11.0pt"><b>兵力 I</b></p>
+<p style="top:705.3pt;left:508.8pt;font-size:10.7pt"><b>兵力 III</b></p>
+<p style="top:713.2pt;left:135.0pt;font-size:10.2pt;width:135.0pt;white-space:normal;line-height:1.15em">凯撒、Antonius、Octavian；庞培、Scipio、Brutus。将领算子包含其</p>
+<p style="top:739.1pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">3.27 克利奥帕特拉</span></b></p>
+<p style="top:739.7pt;left:632.4pt;font-size:11.0pt"><b>兵力</b> </p>
+<p style="top:752.8pt;left:626.9pt;font-size:11.0pt">（最高 III）</p>
+<p style="top:740.9pt;left:531.6pt;font-size:11.0pt"><b>军团</b> </p>
+<p style="top:754.0pt;left:520.7pt;font-size:11.0pt">（13）</p>
+<p style="top:753.6pt;left:358.1pt;font-size:10.2pt;width:136.9pt;white-space:normal;line-height:1.15em">克利奥帕特拉代表埃及的军队，评级为 C1。按本规则，她不是将领。克利奥帕特拉开局时属于庞培一方，但可为任意一方作战。</p>
+<p style="top:761.2pt;left:61.2pt;font-size:10.2pt;width:208.8pt;white-space:normal;line-height:1.15em">重要的卫队，通常是精锐骑兵。玩家开局时有两个将领。若某位将领阵亡，第三个可投入游戏（参见 7.51）。</p>
+<p style="top:834.6pt;left:282.5pt;font-size:11.0pt">参见：7.52。</p>
+<p style="top:846.5pt;left:500.0pt;font-size:11.0pt"><b>征募城市</b></p>
+<p style="top:860.3pt;left:499.8pt;font-size:11.0pt">（RAVENNA）</p>
+<p style="top:853.4pt;left:668.8pt;font-size:11.0pt"><b>战斗</b> </p>
+<p style="top:866.5pt;left:680.6pt;font-size:11.0pt">（C3）</p>
+<p style="top:930.8pt;left:380.1pt;font-size:14.6pt">2</p>
+<p style="top:933.7pt;left:68.8pt;font-size:11.0pt"><b>版权所有 © 2023 Columbia Games, Inc.</b></p>
+<p style="top:933.7pt;left:646.7pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+
+<div id="page3" style="background-image:url('rules3.jpg');width:765.0pt;height:990.0pt">
+<p style="top:57.2pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:100.7pt;left:61.2pt;font-size:17.1pt"><b><span style="color:#9d0a0e">4.0 地图板</span></b></p>
+<p style="top:100.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.4 海域</span></b></p>
+<p style="top:100.9pt;left:506.2pt;font-size:11.0pt"><b>战场遗址</b></p>
+<p style="top:113.9pt;left:506.2pt;font-size:9.5pt;width:233.8pt;white-space:normal;line-height:1.15em">地图上标出了各主要战场遗址，红色表示凯撒取得的胜利，绿色表示庞培取得的胜利。</p>
+<p style="top:115.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">共有九 (9) 片海域：Atlanticus、Hispanum、Tyrrhenum、Internum、Hadriaticum、Egypticum、Aegaeum、Propontis 和 Pontus Euxinus。这些海域只能由战舰占领和控制。友方：由你的一艘或多艘战舰占领的海域。敌方：由一艘或多艘敌方战舰占领的海域。空置：对双方均非友方。争夺中：包含双方战舰、等待战斗结算的海域。<b>海域控制：</b>与城市一样，海域控制的变化立即生效。海域一旦空置，立即变为中立。</p>
+<p style="top:122.5pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">地图板描绘了地中海及周边地区。凯撒玩家坐在地图的北缘，庞培玩家坐在南缘。</p>
+<p style="top:144.3pt;left:506.2pt;font-size:11.0pt"><b>港口</b></p>
+<p style="top:157.3pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">下面列出各港口及其相邻海域。主要港口以大写字母标示。</p>
+<p style="top:185.0pt;left:551.5pt;font-size:9.7pt"><b>海域港口</b></p>
+<p style="top:201.0pt;left:526.6pt;font-size:9.5pt">Atlanticus: Burdigala, Gades, Olisipo, Portus, </p>
+<p style="top:198.4pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.1 地点</span></b></p>
+<p style="top:212.5pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">地图上的算子必须位于城市或海域上。战舰必须位于海域上或港口城市中。</p>
+<p style="top:213.0pt;left:576.2pt;font-size:9.5pt">Sala, Tingis.</p>
+<p style="top:226.2pt;left:506.2pt;font-size:9.5pt"></p>
+<p style="top:226.2pt;left:526.0pt;font-size:9.5pt">Hispanum: Caralis, Carthago Nova, Genua, </p>
+<p style="top:238.2pt;left:576.2pt;font-size:9.5pt">Iomnium, Massilia, Narbo, Siga, </p>
+<p style="top:250.2pt;left:576.2pt;font-size:9.5pt">Tarraco, Tingis, Utica.</p>
+<p style="top:262.1pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.2 城市</span></b></p>
+<p style="top:263.5pt;left:506.2pt;font-size:9.5pt"><b><i></i></b></p>
+<p style="top:263.5pt;left:522.7pt;font-size:9.5pt">Tyrrhenum: Aleria, Caralis, Genua, Lilybaeum, </p>
+<p style="top:275.5pt;left:576.2pt;font-size:9.5pt">Messana, Neapolis, Rhegium, </p>
+<p style="top:287.5pt;left:576.2pt;font-size:9.5pt">Rome, Utica.</p>
+<p style="top:276.2pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">城市决定了算子的移动与位置。共有十一座城市的价值为 1 或 2。这些数值（合计 13）即为胜利点（VP）。这些数值对越冬（8.4）也很重要。</p>
+<p style="top:300.7pt;left:506.2pt;font-size:9.5pt"><b><i></i></b></p>
+<p style="top:300.7pt;left:528.9pt;font-size:9.5pt">Internum: Ambracia, Brundisium, Creta, </p>
+<p style="top:312.7pt;left:576.2pt;font-size:9.5pt">Cyrene, Lilybaeum, Messana, </p>
+<p style="top:324.7pt;left:576.2pt;font-size:9.5pt">Pylos, Rhegium, Syracuse, Tacape, </p>
+<p style="top:336.7pt;left:576.2pt;font-size:9.5pt">Thubactus, Utica.</p>
+<p style="top:350.0pt;left:506.2pt;font-size:9.5pt"><b><i></i></b></p>
+<p style="top:350.0pt;left:517.8pt;font-size:9.5pt">Hadriaticum: Aquileia, Brundisium, Dyrrachium, </p>
+<p style="top:352.1pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.21 城市控制</span></b></p>
+<p style="top:362.0pt;left:576.2pt;font-size:9.5pt">Ravenna, Salone, Sipontum.</p>
+<p style="top:363.4pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.41 岛屿</span></b></p>
+<p style="top:366.2pt;left:80.0pt;font-size:11.0pt">城市的控制状态可以是：</p>
+<p style="top:375.2pt;left:506.2pt;font-size:9.5pt"><b><i></i></b></p>
+<p style="top:375.2pt;left:528.5pt;font-size:9.5pt">Aegaeum: Aenos, Athena, Creta, Ephesus, </p>
+<p style="top:377.5pt;left:301.3pt;font-size:10.2pt;width:193.7pt;white-space:normal;line-height:1.15em">Corsica、Sardinia、Sicilia、Creta 和 Cyprus 诸岛可进入。其他所有岛屿均不可进入。往返可进入岛屿的移动需要战舰或两栖移动（6.3）。</p>
+<p style="top:383.1pt;left:67.5pt;font-size:10.2pt;width:202.5pt;white-space:normal;line-height:1.15em">友方：由你的一枚或多枚算子占领。敌方：对你的对手为友方。空置：对双方均非友方。争夺中：包含双方的算子，等待战斗结算。<b>重要：</b>城市控制的变化立即生效。友方城市一旦空置，立即变为中立。同样，进攻敌方城市时，哪怕只投入一枚算子，也会立即将其转为争夺中状态，直至战斗结算完毕。</p>
+<p style="top:387.2pt;left:576.2pt;font-size:9.5pt">Thessalonika.</p>
+<p style="top:400.5pt;left:506.2pt;font-size:9.5pt"><b><i></i></b></p>
+<p style="top:413.7pt;left:506.2pt;font-size:9.5pt"><b><i></i></b></p>
+<p style="top:427.0pt;left:506.2pt;font-size:9.5pt"><b><i></i></b></p>
+<p style="top:400.5pt;left:527.7pt;font-size:9.5pt">Propontis: Byzantium, Nicomedia.</p>
+<p style="top:413.7pt;left:535.0pt;font-size:9.5pt">Euxinus: Byzantium, Sinope.</p>
+<p style="top:427.0pt;left:524.8pt;font-size:9.5pt">Egypticum: Alexandria, Antioch, </p>
+<p style="top:439.0pt;left:576.2pt;font-size:9.5pt">Catabathmus, Creta, Perga, </p>
+<p style="top:451.0pt;left:576.2pt;font-size:9.5pt">Pelusium, Salamis, Tarsus.</p>
+<p style="top:453.4pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.42 港口</span></b></p>
+<p style="top:467.5pt;left:301.3pt;font-size:10.2pt;width:193.7pt;white-space:normal;line-height:1.15em">所有位于海岸线上的城市都是港口。部分港口带有战舰符号，标示为主要港口，这些港口是建造战舰的必需条件。位于海域边界上的港口可通往两 (2) 片海域。Utica 和 Creta 可通往三 (3) 片海域。详见侧栏说明。</p>
+<p style="top:469.3pt;left:506.2pt;font-size:11.0pt"><b>神祇牌</b></p>
+<p style="top:482.3pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">Apollo：复制你的对手上一回合打出的牌。被复制的牌决定本回合谁为玩家 1。当 Apollo 复制神祇牌时，不会取消该回合；但是，两张神祇牌一起打出时，则会取消该回合。Jupiter：掷骰，随机使一座与友方城市相邻的城市中的 1 枚敌方算子叛变。掷骰决定哪枚算子叛变。将领或战舰不会叛变；改为将其翻开，然后减少 1 级兵力。克利奥帕特拉不是将领，可能叛变。示例：对于 3 枚算子的集群，掷 1d6：1-2 = 第 1 枚算子，3-4 = 第 2 枚算子，5-6 = 第 3 枚。对于 5 枚算子的集群，掷 1d6，掷出 6 则重掷。Mars：进行 1 次集群移动（仅限地面部队）。选择 1 场战斗。在该战斗的第 1 轮中，所有进攻方算子先于任何防守方算子开火。注意：防守方可能连续开火两次（第 1 轮最后开火，第 2 轮最先开火）。你可以发起多场战斗，但只有 1 场获得 Mars 效果。Mercury：1 个集群中的地面算子可额外移动 1 座城市。算子可向多个方向移动，并可按意愿使用（或不使用）该加成。Neptune：这实质上是一张适用于舰船的“Mars”牌。Pluto：为 1 次集群移动提高所有进攻的道路上限，但不适用于其他移动，也不适用于撤退/重整。仅限地面部队。Vulcan：将指定敌方城市中的所有算子减少 1 级兵力。以 I 级兵力存在的算子（包括战舰和将领）被消灭。例外：</p>
+<p style="top:579.0pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.3 道路</span></b></p>
+<p style="top:593.1pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">城市之间由当时的重要道路相连，其中一些道路因历史意义而得名。算子通过这些道路从一座城市移动到另一座城市。</p>
+<p style="top:652.1pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.31 道路等级</span></b></p>
+<p style="top:666.2pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">地图上标出两个等级的道路：主要道路（实线）和次要道路（虚线）。在一个游戏回合中，主要道路可通行四 (4) 枚算子，次要道路只能通行两 (2) 枚。参见 6.11。</p>
+<p style="top:738.4pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">4.32 海峡</span></b></p>
+<p style="top:752.5pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">地图上有四条海峡，各以蓝色箭头标示：Herculeum、Messana、Hellespontus 和 Bosphorus。每个游戏回合，每条海峡可有两 (2) 枚地面算子通过，但当对岸城市被防守时，只能有一 (1) 枚地面算子通过。战舰从一片海域移动到相邻海域时忽略海峡。海峡两岸城市的控制权对战舰或两栖移动没有影响。</p>
+<p style="top:888.8pt;left:518.8pt;font-size:9.7pt">克利奥帕特拉以 I 级兵力时不会被减级。</p>
+<p style="top:929.6pt;left:372.6pt;font-size:14.6pt">3</p>
+<p style="top:932.5pt;left:61.2pt;font-size:11.0pt"><b>Copyright © 2023 Columbia Games, Inc.</b></p>
+<p style="top:932.5pt;left:639.2pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+
+<div id="page4" style="background-image:url('rules4.jpg');width:765.0pt;height:990.0pt">
+<p style="top:57.2pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:100.7pt;left:61.2pt;font-size:17.1pt"><b><span style="color:#9d0a0e">5.0 部署</span></b></p>
+<p style="top:100.8pt;left:282.8pt;font-size:14.6pt"><b><span style="color:#9d0a0e">凯撒，705（公元前 49 年）</span></b></p>
+<p style="top:100.8pt;left:506.5pt;font-size:14.6pt"><b><span style="color:#9d0a0e">庞培，705（公元前 49 年）</span></b></p>
+<p style="top:117.8pt;left:282.5pt;font-size:12.2pt">Caesar: Ravenna</p>
+<p style="top:132.8pt;left:282.5pt;font-size:12.2pt">Legio 13: Ravenna</p>
+<p style="top:147.8pt;left:282.5pt;font-size:12.2pt">Navis 2: Ravenna</p>
+<p style="top:166.5pt;left:282.5pt;font-size:12.2pt">Antonius: Genua</p>
+<p style="top:181.5pt;left:282.5pt;font-size:12.2pt">Legio 8: Genua</p>
+<p style="top:196.5pt;left:282.5pt;font-size:12.2pt">Legio 12: Genua</p>
+<p style="top:215.3pt;left:282.5pt;font-size:12.2pt">Legio 11: Massilia</p>
+<p style="top:230.3pt;left:282.5pt;font-size:12.2pt">Legio 14: Massilia</p>
+<p style="top:245.3pt;left:282.5pt;font-size:12.2pt">Navis 1: Massilia</p>
+<p style="top:264.0pt;left:282.5pt;font-size:12.2pt">Legio 7: Narbo</p>
+<p style="top:279.0pt;left:282.5pt;font-size:12.2pt">Legio 9: Narbo</p>
+<p style="top:294.0pt;left:282.5pt;font-size:12.2pt">Legio 10: Narbo</p>
+<p style="top:312.8pt;left:282.5pt;font-size:12.2pt">Legio 16: Lugdunum</p>
+<p style="top:327.8pt;left:282.5pt;font-size:12.2pt">Equitatus 1: Lugdunum</p>
+<p style="top:117.8pt;left:506.2pt;font-size:12.2pt">Pompey: Neapolis</p>
+<p style="top:132.8pt;left:506.2pt;font-size:12.2pt">Legio 1: Neapolis</p>
+<p style="top:147.8pt;left:506.2pt;font-size:12.2pt">Navis 1: Neapolis</p>
+<p style="top:166.5pt;left:506.2pt;font-size:12.2pt">Legio 3: Brundisium</p>
+<p style="top:185.3pt;left:506.2pt;font-size:12.2pt">Legio 37: Syracuse</p>
+<p style="top:204.0pt;left:506.2pt;font-size:12.2pt">Scipio: Antioch</p>
+<p style="top:219.0pt;left:506.2pt;font-size:12.2pt">Legio 34: Antioch</p>
+<p style="top:237.8pt;left:506.2pt;font-size:12.2pt">Cleopatra: Alexandria</p>
+<p style="top:252.8pt;left:506.2pt;font-size:12.2pt">Navis 2: Alexandria</p>
+<p style="top:271.5pt;left:506.2pt;font-size:12.2pt">Legio 39: Utica</p>
+<p style="top:286.5pt;left:506.2pt;font-size:12.2pt">Navis 3: Utica</p>
+<p style="top:305.3pt;left:506.2pt;font-size:12.2pt">Legio 2: Carthago Nova</p>
+<p style="top:320.3pt;left:506.2pt;font-size:12.2pt">Legio 4: Carthago Nova</p>
+<p style="top:339.0pt;left:506.2pt;font-size:12.2pt">Legio 5: Tarraco</p>
+<p style="top:354.0pt;left:506.2pt;font-size:12.2pt">Legio 6: Tarraco</p>
+<p style="top:369.0pt;left:506.2pt;font-size:12.2pt">Equitatus 1: Tarraco</p>
+<p style="top:129.0pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">5.1 历史部署</span></b></p>
+<p style="top:143.1pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">双方玩家按所列内容在城市中部署算子。算子始终以满兵力竖立部署。</p>
+<p style="top:192.8pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">5.2 征募池</span></b></p>
+<p style="top:206.9pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">每名玩家在版图外维持一个征募池。征募池中的算子竖立放置，以隐藏其身份。玩家花费征募点，将算子从自己的征募池部署到地图上。除将领外（见 7.51），游戏中被消灭的算子会返回征募池，但在当前年份结束前始终正面朝上放置。这些算子要到下一年才能被征募。</p>
+<p style="top:335.3pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">5.3 自由部署</span></b></p>
+<p style="top:349.4pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">一种可选的部署方式。玩家按历史战斗序列（OB）部署算子，但只要保持每座城市原先的部署算子数量，就可以调换地图上的任意算子。不能用友方征募池中的算子替代。示例：在历史战斗序列中，庞培在那不勒斯有 3 个算子。采用自由部署时，历史部署中的任意 3 个算子都可以放在那里。</p>
+<p style="top:365.3pt;left:282.5pt;font-size:12.2pt"><b>征募池</b></p>
+<p style="top:384.0pt;left:282.5pt;font-size:12.2pt"><b><i>Octavian</i></b></p>
+<p style="top:402.8pt;left:282.5pt;font-size:12.2pt"><b>Legio 17, 18, 19, 20, 21</b></p>
+<p style="top:421.5pt;left:282.5pt;font-size:12.2pt"><b>Auxilia 1, 2, 3, 4</b></p>
+<p style="top:440.3pt;left:282.5pt;font-size:12.2pt"><b>Equitatus 2, 3, 4</b></p>
+<p style="top:459.0pt;left:282.5pt;font-size:12.2pt"><b>Ballista</b></p>
+<p style="top:477.8pt;left:282.5pt;font-size:12.2pt"><b>Navis 3, 4, 5</b></p>
+<p style="top:406.5pt;left:506.2pt;font-size:12.2pt"><b>征募池</b></p>
+<p style="top:425.3pt;left:506.2pt;font-size:12.2pt"><b><i>Brutus</i></b></p>
+<p style="top:444.0pt;left:506.2pt;font-size:12.2pt"><b>Legio 32, 33, 35, 36, 38</b></p>
+<p style="top:462.8pt;left:506.2pt;font-size:12.2pt"><b>Auxilia 1, 2, 3, 4</b></p>
+<p style="top:481.5pt;left:506.2pt;font-size:12.2pt">Equitatus 2, 3, Elephant</p>
+<p style="top:500.3pt;left:506.2pt;font-size:12.2pt"><b>Ballista</b></p>
+<p style="top:519.0pt;left:506.2pt;font-size:12.2pt"><b>Navis 4, 5</b></p>
+<p style="top:932.1pt;left:376.4pt;font-size:14.6pt">4</p>
+<p style="top:935.0pt;left:65.0pt;font-size:11.0pt"><b>版权所有 © 2023 Columbia Games, Inc.</b></p>
+<p style="top:935.0pt;left:642.9pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+
+<div id="page5" style="background-image:url('rules5.jpg');width:765.0pt;height:990.0pt">
+<p style="top:55.9pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:100.7pt;left:61.2pt;font-size:17.1pt"><b><span style="color:#9d0a0e">6.0 指挥阶段</span></b></p>
+<p style="top:100.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.14 响应移动</span></b></p>
+<p style="top:100.9pt;left:506.2pt;font-size:11.0pt"><b>移动示例</b></p>
+<p style="top:113.9pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">花费 1 MP，玩家可以将 Massilia 的任意/全部算子移动至 Narbo、Lugdunum 和 Genua 中的一个或多个地点。若不发起进攻，算子可以继续移动至 Tarraco、Burdigala、Cenabum、Treveri、Ravenna 或罗马中的任意/全部地点。若 Massilia 的算子中有战舰，它们可以移动至 Mare Hispanum；若不发起进攻，还可以继续移动至相邻的海域或港口。</p>
+<p style="top:115.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">玩家 2 可以花费 MP，将未被牵制的算子移动去增援争夺中城市/海域内的防守方算子。算子只能从相邻城市/海域进行响应。<b>重要：</b>响应的算子总是置于预备队（7.3），并且不会改变被牵制算子（6.13）的状态。</p>
+<p style="top:122.5pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">玩家 1 使用其当前生效卡牌上的数值进行移动，然后进行征募；之后玩家 2 照此执行。</p>
+<p style="top:172.1pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.1 集群移动</span></b></p>
+<p style="top:186.2pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">指挥牌具有 1 至 4 点移动点（MP）。每 1 点 MP 允许一个地点（城市或海域）中的任意/全部算子移动至相邻城市/海域。若不发起进攻，算子可以继续移动至下一个相邻地点。移动过的算子在本游戏回合内不能再次移动，撤退或重整除外。算子完成移动后，将其翻面朝下，表示其本回合不能再移动。</p>
+<p style="top:204.3pt;left:506.2pt;font-size:11.0pt"><b>移动与进攻</b></p>
+<p style="top:217.3pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">算子进攻时只能移动一个城市/海域的距离。这有许多微妙的含义。例如，假设 6 个凯撒算子位于 Massilia，3 个庞培算子位于 Tarraco，另有 3 个位于 Genua。凯撒的算子无法进攻 Tarraco，因为那里相隔两次移动。Genua 相邻，因此可以用 4 个凯撒算子进攻（道路上限）。然而，与许多其他游戏不同，剩余的 2 个凯撒算子也不能经由 Lugdunum 同时进攻 Genua，因为那将是一次跨越两个城市的移动。但请注意 Mercury 卡牌的效果，它可能允许进攻 Tarraco，和/或对 Genua 发起两路进攻。</p>
+<p style="top:220.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.15 堆叠</span></b></p>
+<p style="top:235.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">在一个游戏年度中，算子没有堆叠限制。堆叠限制在冬季回合适用。参见 8.4。</p>
+<p style="top:284.6pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.2 战舰移动</span></b></p>
+<p style="top:298.7pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">战舰从港口移动至相邻海域（或反之），或从一个海域移动至相邻海域。它们绝不能从一个港口直接移动至另一个港口，除非经由相邻海域。当与陆军算子位于同一地点时，战舰可以作为该城市集群移动的一部分移动至海域。参见：战舰移动示例。战舰可以移动一（1）次并进攻，或移动两（2）次而不进攻。示例见侧栏。战舰只能从相邻海域/港口进攻/响应。关于进攻与响应的更多细节，参见 6.12 和 7.3。</p>
+<p style="top:344.6pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.11 道路上限</span></b></p>
+<p style="top:358.7pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">沿任意道路移动的算子数量上限因道路类型而异：</p>
+<p style="top:388.7pt;left:61.2pt;font-size:11.0pt"></p>
+<p style="top:403.1pt;left:61.2pt;font-size:11.0pt"></p>
+<p style="top:417.5pt;left:61.2pt;font-size:11.0pt"></p>
+<p style="top:434.4pt;left:67.7pt;font-size:11.0pt"><b>示例：</b>最多 4 个算子可以</p>
+<p style="top:447.5pt;left:67.5pt;font-size:11.0pt">从 Genua 移动至罗马，一或</p>
+<p style="top:460.6pt;left:67.5pt;font-size:11.0pt">两个算子可以从 Ravenna 移动至</p>
+<p style="top:473.7pt;left:67.5pt;font-size:11.0pt">罗马。</p>
+<p style="top:490.6pt;left:80.0pt;font-size:11.0pt">道路上限对每位玩家分别适用。因此，</p>
+<p style="top:503.7pt;left:61.2pt;font-size:11.0pt">双方玩家可以在同一游戏回合内沿</p>
+<p style="top:516.9pt;left:61.2pt;font-size:11.0pt">同一条次要道路各移动两个算子。</p>
+<p style="top:533.7pt;left:67.7pt;font-size:11.0pt"><b>示例：</b>玩家 1 将 4 个算子从</p>
+<p style="top:546.9pt;left:67.5pt;font-size:11.0pt">Massilia 经 Genua 移动至 Ravenna。玩家 2</p>
+<p style="top:560.0pt;left:67.5pt;font-size:11.0pt">现在将 4 个算子从罗马经 Genua</p>
+<p style="top:573.1pt;left:67.5pt;font-size:11.0pt">移动至 Massilia。双方都使用了</p>
+<p style="top:586.2pt;left:67.5pt;font-size:11.0pt">Massilia 与 Genua 之间的路段，但</p>
+<p style="top:599.4pt;left:67.5pt;font-size:11.0pt"><i>时间不同。当然，如果玩家 1</i></p>
+<p style="top:612.5pt;left:67.5pt;font-size:11.0pt">在 Genua 留下至少 1 个算子，玩家 2</p>
+<p style="top:625.6pt;left:67.5pt;font-size:11.0pt"><i>就无法越过该算子</i></p>
+<p style="top:638.7pt;left:67.5pt;font-size:11.0pt">前往 Massilia，除非打一场战斗。</p>
+<p style="top:388.7pt;left:76.4pt;font-size:11.0pt">主要道路：4 个算子</p>
+<p style="top:403.1pt;left:76.1pt;font-size:11.0pt">次要道路：2 个算子</p>
+<p style="top:417.5pt;left:75.1pt;font-size:11.0pt">海峡：2 个算子（进攻时为 1 个）</p>
+<p style="top:391.7pt;left:506.2pt;font-size:11.0pt"><b>牵制示例</b></p>
+<p style="top:404.6pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">五（5）个算子防守罗马。四（4）个算子从 Genua 进攻，两（2）个从 Ravenna 进攻，后者为预备队。假设 Genua 的算子为主攻，则罗马共有 4 个算子被牵制，但 1 个未被牵制，可以移动，只是不能经由进攻方正在使用的两条道路。</p>
+<p style="top:483.0pt;left:506.2pt;font-size:11.0pt"><b>海上力量</b></p>
+<p style="top:496.0pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">战舰的作用是夺取海域控制权，以便实施两栖移动。它们还可以进攻并占领敌方港口，或占领空置港口。</p>
+<p style="top:504.0pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.3 两栖移动</span></b></p>
+<p style="top:518.1pt;left:301.3pt;font-size:10.2pt;width:193.7pt;white-space:normal;line-height:1.15em">陆军算子可以从一个港口出发，经由一个或多个相邻的友方海域，移动至任意其他友方或空置港口。每算子花费 1 MP。两栖移动必须在该回合任何其他移动之前进行。因此，用于两栖移动的海域在该回合任何其他移动进行之前就必须已是友方。算子不能在同一回合内既经陆路又经海路移动（反之亦然）。1 个战舰算子必须在整个指挥阶段留在被穿越的海域；其他战舰可以随意移动。两栖移动绝不能以敌方或争夺中的港口为目标。争夺中城市内未被牵制（6.13）的陆军算子可以进行两栖移动，前提是相邻海域为友方。</p>
+<p style="top:550.4pt;left:506.2pt;font-size:11.0pt"><b>战舰移动示例</b></p>
+<p style="top:563.4pt;left:506.2pt;font-size:9.7pt">1. 位于 Massilia 的战舰可以移动至友方</p>
+<p style="top:575.4pt;left:506.2pt;font-size:9.7pt">或空置的 Mare Hispanum。若不进攻，</p>
+<p style="top:587.4pt;left:506.2pt;font-size:9.7pt">该战舰随后可以移动至 Oceanus Atlanticus，或</p>
+<p style="top:599.4pt;left:506.2pt;font-size:9.7pt">Mare Tyrrhenum，或移动至 Mare Hispanum 上</p>
+<p style="top:611.4pt;left:506.2pt;font-size:9.7pt">任意其他友方或空置港口（Utica、Caralis、</p>
+<p style="top:623.4pt;left:506.2pt;font-size:9.7pt">Iomnium、Siga、Tingis、Carthago Nova、Tarraco、</p>
+<p style="top:635.4pt;left:506.2pt;font-size:9.7pt">Narbo 和 Genua）。</p>
+<p style="top:651.1pt;left:506.2pt;font-size:9.7pt">2. 位于 Mare Internum 的战舰可以移动</p>
+<p style="top:663.1pt;left:506.2pt;font-size:9.7pt">至 Mare Tyrrhenum、Mare Hadriaticum、Mare</p>
+<p style="top:675.1pt;left:506.2pt;font-size:9.7pt">Aegaeum 或 Mare Egypticum。若不进攻，</p>
+<p style="top:687.1pt;left:506.2pt;font-size:9.7pt">移动至 Mare Aegaeum 的战舰可以</p>
+<p style="top:699.1pt;left:506.2pt;font-size:9.7pt">再移动至另一个相邻的友方或空置海域</p>
+<p style="top:711.1pt;left:506.2pt;font-size:9.7pt">（Propontis 或 Mare Egypticum），或移动至该海域</p>
+<p style="top:723.1pt;left:506.2pt;font-size:9.7pt">上任意友方或空置港口（Creta、Athena、</p>
+<p style="top:735.1pt;left:506.2pt;font-size:9.7pt">Thessalonika、Aenos 或 Ephesus）。注意，</p>
+<p style="top:747.1pt;left:506.2pt;font-size:9.7pt">Pergamum 城不是港口。</p>
+<p style="top:659.6pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.12 进攻</span></b></p>
+<p style="top:673.7pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">进入敌方城市/海域的算子为进攻方；敌方算子为防守方。算子只能从相邻城市/海域发起进攻。玩家可以经由两条或更多道路进攻，但每条道路都需要单独花费 1 MP。首先使用的道路/边界为主攻。使用其他道路/边界的算子为预备队。参见 6.2 和 7.3。</p>
+<p style="top:765.5pt;left:506.2pt;font-size:11.0pt"><b>两栖移动示例</b></p>
+<p style="top:778.5pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">凯撒拥有 3 个战舰，分别在 Mare Tyrrhenum、Mare Internum 和 Mare Egypticum 上各 1 个。他选择花费 2 MP，将两个军团从罗马两栖移动至空置的 Antioch。这是可行的，因为所穿越的三个海域均为友方且相邻，而且该两栖移动是在任何其他移动之前进行的。注意，玩家 1 的两栖移动在指挥阶段内、玩家 2 移动之前完成。</p>
+<p style="top:791.5pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.13 牵制</span></b></p>
+<p style="top:805.6pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">进攻方算子（不包括预备队）使同等数量的防守方算子无法移动。由防守方选择哪些算子被牵制。“未被牵制”的算子可以正常移动，甚至可以进攻，但不能使用敌方在该场战斗中使用的任何道路或海域边界。</p>
+<p style="top:929.6pt;left:380.1pt;font-size:14.6pt">5</p>
+<p style="top:932.5pt;left:68.8pt;font-size:11.0pt"><b>版权所有 © 2023 Columbia Games, Inc.</b></p>
+<p style="top:932.5pt;left:646.7pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+
+<div id="page6" style="background-image:url('rules6.jpg');width:765.0pt;height:990.0pt">
+<p style="top:55.9pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:100.9pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">6.4 征募</span></b></p>
+<p style="top:100.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.3 战斗预备队</span></b></p>
+<p style="top:100.9pt;left:506.2pt;font-size:11.0pt"><b>征募</b></p>
+<p style="top:114.0pt;left:506.2pt;font-size:9.6pt;width:233.8pt;white-space:normal;line-height:1.15em">尽管许多算子只能在指定的城市部署，但兵力等级可以在任何城市加给这些算子。战象每级仍花费 1LP，可提升至满兵力（IV），共需 2LP。</p>
+<p style="top:115.0pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">指挥牌上有 1、2 或 3 个征募点（LP）。每个 LP 可用于：</p>
+<p style="top:115.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">当通过两条或更多道路或海域边界进攻时，最先使用的道路/边界即为主攻。使用其他道路/边界的算子为预备队。玩家 2 为增援玩家 1 发起的战斗而移动的算子也是预备队。预备队算子在第 1 轮不能开火、撤退或承受命中。它们在第 2 轮开始时揭示并到场，正常进行战斗行动。示例：凯撒从 Narbo 以 4 个算子（主攻）进攻 Tarraco，并从 Bilbilis 以 2 个算子进攻。庞培有 3 个算子防守 Tarraco，但从 Nova Carthago 移动 4 个算子到 Tarraco。第 1 轮由 Tarraco 的 3 个算子对抗来自 Narbo 的 4 个凯撒算子。来自 Bilbilis 的凯撒算子与来自 Nova Carthago 的庞培算子为预备队，在第 2 轮到场。</p>
+<p style="top:145.4pt;left:67.5pt;font-size:11.0pt">• 将一个（1）兵力等级加给一个（1）</p>
+<p style="top:158.9pt;left:73.8pt;font-size:11.0pt">现有算子。多个等级可以加给</p>
+<p style="top:172.4pt;left:73.8pt;font-size:11.0pt">同一算子，每级花费 1LP。</p>
+<p style="top:185.9pt;left:73.8pt;font-size:11.0pt">移动过的算子仍可征募，只要</p>
+<p style="top:199.4pt;left:73.8pt;font-size:11.0pt">它们位于友方城市（非争夺中）。</p>
+<p style="top:185.2pt;left:506.2pt;font-size:11.0pt"><b>战斗顺序</b></p>
+<p style="top:200.8pt;left:506.2pt;font-size:9.6pt;width:233.8pt;white-space:normal;line-height:1.15em">战斗顺序（7.1）由玩家 1 控制。这一点可能很重要，因为战斗的结果会把城市或海域的控制权从争夺中转为胜者一方的友方，而这会影响撤退与重整。</p>
+<p style="top:216.6pt;left:67.5pt;font-size:11.0pt">• 可以从玩家的征募池中选择一个（1）</p>
+<p style="top:230.1pt;left:73.8pt;font-size:11.0pt">新算子，以最低兵力部署在</p>
+<p style="top:243.6pt;left:73.8pt;font-size:11.0pt">一座城市。兵力等级可以</p>
+<p style="top:257.1pt;left:73.8pt;font-size:11.0pt">立即加给新算子，每</p>
+<p style="top:270.6pt;left:73.8pt;font-size:11.0pt">级花费 1LP（包括战象）。</p>
+<p style="top:284.1pt;left:73.8pt;font-size:11.0pt">如有需要，多个新算子可以部署在</p>
+<p style="top:297.6pt;left:73.8pt;font-size:11.0pt">同一座城市。</p>
+<p style="top:314.9pt;left:80.0pt;font-size:11.0pt">将领可部署在任何友方城市。</p>
+<p style="top:332.1pt;left:80.0pt;font-size:11.0pt">军团部署在其命名城市，</p>
+<p style="top:345.6pt;left:80.0pt;font-size:11.0pt">该城市必须为友方。</p>
+<p style="top:362.9pt;left:80.0pt;font-size:11.0pt">骑兵/战象部署在其</p>
+<p style="top:376.4pt;left:80.0pt;font-size:11.0pt">命名城市，该城市必须为友方。</p>
+<p style="top:393.6pt;left:80.0pt;font-size:11.0pt">辅助部队/弩炮可部署在任何友方</p>
+<p style="top:407.1pt;left:80.0pt;font-size:11.0pt">城市。</p>
+<p style="top:424.4pt;left:80.0pt;font-size:11.0pt">战舰可部署在任何友方主要港口。</p>
+<p style="top:437.9pt;left:80.0pt;font-size:11.0pt">兵力等级可以加给现有战舰，</p>
+<p style="top:451.4pt;left:80.0pt;font-size:11.0pt">只要在任何港口，但绝不能在海上。</p>
+<p style="top:468.2pt;left:80.0pt;font-size:11.0pt">重要：在所有情况下，新算子与</p>
+<p style="top:481.4pt;left:80.0pt;font-size:11.0pt"><i>兵力等级都必须在友方城市中</i></p>
+<p style="top:494.5pt;left:80.0pt;font-size:11.0pt"><i>征募，即当前由至少一个</i></p>
+<p style="top:507.6pt;left:80.0pt;font-size:11.0pt"><i>友方算子占领的城市。新算子与</i></p>
+<p style="top:520.7pt;left:80.0pt;font-size:11.0pt">兵力等级绝不能加给空置或</p>
+<p style="top:533.9pt;left:80.0pt;font-size:11.0pt"><i>争夺中的城市。</i></p>
+<p style="top:280.2pt;left:506.2pt;font-size:11.0pt"><b>战斗行动</b></p>
+<p style="top:293.1pt;left:506.2pt;font-size:9.5pt;width:233.8pt;white-space:normal;line-height:1.15em">凯撒（A3）与骑兵（B2）进攻庞培（B3）与战舰（D2）。战斗行动顺序：</p>
+<p style="top:320.9pt;left:518.8pt;font-size:9.7pt">凯撒：进攻 A3</p>
+<p style="top:336.6pt;left:518.8pt;font-size:9.7pt">庞培：防守 B3</p>
+<p style="top:352.4pt;left:518.8pt;font-size:9.7pt">凯撒的骑兵：进攻 B2</p>
+<p style="top:368.1pt;left:518.8pt;font-size:9.7pt">庞培的战舰：防守 D2</p>
+<p style="top:399.0pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.31 击溃</span></b></p>
+<p style="top:402.3pt;left:506.2pt;font-size:11.0pt"><b>进攻方/防守方</b></p>
+<p style="top:413.1pt;left:301.3pt;font-size:10.2pt;width:193.7pt;white-space:normal;line-height:1.15em">预备队算子若其主力在第 1 轮被消灭，则被击溃。被击溃的算子立即失去一个（1）兵力等级，然后正常战斗。重要：若被击溃的一方是防守方，则进攻方在余下的战斗中成为防守方。</p>
+<p style="top:415.3pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">由于双方在战斗前都要移动，一方可能在某些战斗中是防守方，在另一些战斗中是进攻方。</p>
+<p style="top:473.4pt;left:506.2pt;font-size:11.0pt"><b>击溃</b></p>
+<p style="top:486.5pt;left:506.2pt;font-size:9.6pt;width:233.8pt;white-space:normal;line-height:1.15em">这 1 级惩罚适用于进攻和/或防守的预备队。预备队的兵力等级损失，反映了目睹溃兵逃跑时预期会产生的士气损失。</p>
+<p style="top:519.0pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.4 战斗命中</span></b></p>
+<p style="top:533.1pt;left:301.3pt;font-size:10.2pt;width:193.7pt;white-space:normal;line-height:1.15em">每个开火的算子在其战斗行动中，按其当前兵力投掷同等数量的骰子。每个小于或等于该算子火力的骰点都算一次命中。示例：凯撒 3 投掷 3 颗骰子。他的战斗评级为 A3：掷出 1、2、3 即为命中。每次命中都会使当时最强的敌方算子降低一级。当两个或更多算子并列最高兵力时，由拥有者选择降低哪一个。除将领外，算子被降至 I 级兵力以下时立即被消灭（见 7.5），并返回征募池。注意：战斗不是同时进行的。所有命中都立即结算。</p>
+<p style="top:557.1pt;left:61.2pt;font-size:17.1pt"><b><span style="color:#9d0a0e">7.0 战斗</span></b></p>
+<p style="top:557.7pt;left:506.2pt;font-size:11.0pt"><b>战斗命中</b></p>
+<p style="top:570.6pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">每次命中都会使当时最强的敌方算子降低一级。因此，若对兵力为 III、II、II 的三个敌方算子造成两次命中，第一次命中必须由敌方的 III 级算子承受。此时三个算子都是 II 级兵力，所以下一次命中可以落在任何敌方算子上（由拥有者选择）。</p>
+<p style="top:580.4pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.1 战斗顺序</span></b></p>
+<p style="top:594.5pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">所有移动完成后，战斗逐一进行。由玩家 1 决定先进行哪场战斗。在战斗进行前不揭示算子。按当前兵力将算子（不含预备队）向前倾以示揭示。战斗结束后，将所有算子立正，然后由玩家 1 选择下一场战斗。</p>
+<p style="top:664.8pt;left:506.2pt;font-size:11.0pt"><b>追击</b></p>
+<p style="top:677.8pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">追击由游戏系统自然处理。想要撤退的算子必须等到其正常的战斗行动，这使得速度更快的敌军能在其撤退前开火。如果防守方挺过三个战斗轮，进攻方必须在第 4 轮撤退，但仍会遭到战斗行动相同或更早的防守算子射击。</p>
+<p style="top:709.8pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.2 战斗行动</span></b></p>
+<p style="top:723.9pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">每个算子在每个战斗轮中有一次战斗行动。在其行动中，算子可以开火、撤退或跳过，但第 1 轮不允许撤退。行动顺序取决于战斗评级。“A”类算子先于“B”类，然后是“C”类，再是“D”类。防守的“A”类算子先于进攻的“A”类算子行动，依此类推。所有算子都进行过一次战斗行动后，即完成一轮。战斗最多进行四（4）轮。进攻方算子必须在第 4 轮在其正常战斗行动中撤退。</p>
+<p style="top:749.0pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.41 战象</span></b></p>
+<p style="top:763.1pt;left:301.3pt;font-size:10.2pt;width:193.7pt;white-space:normal;line-height:1.15em">战象算子有 IV 和 II 两个兵力等级。每次命中降低一个等级，这意味着该算子强大但脆弱。</p>
+<p style="top:795.9pt;left:506.2pt;font-size:11.0pt"><b>背叛</b></p>
+<p style="top:808.9pt;left:506.2pt;font-size:9.7pt;width:233.8pt;white-space:normal;line-height:1.15em">战争期间有数个军团倒戈，这由 Jupiter 牌表示，该牌使一个算子转投敌方。甚至著名的 13th legion——曾随凯撒渡过 Rubicon——后来也叛乱并改换阵营。</p>
+<p style="top:812.8pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.42 弩炮</span></b></p>
+<p style="top:826.9pt;left:301.3pt;font-size:10.2pt;width:193.7pt;white-space:normal;line-height:1.15em">弩炮算子在防守时以 B4 战斗，进攻时则以 D4 战斗。</p>
+<p style="top:932.1pt;left:380.1pt;font-size:14.6pt">6</p>
+<p style="top:935.0pt;left:68.8pt;font-size:11.0pt"><b>Copyright © 2023 Columbia Games, Inc.</b></p>
+<p style="top:935.0pt;left:646.7pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+
+<div id="page7" style="background-image:url('rules7.jpg');width:765.0pt;height:990.0pt">
+<p style="top:55.9pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:99.9pt;left:505.0pt;font-size:9.5pt;width:235.0pt;white-space:normal;line-height:1.15em">时间线<br>公元前 60 年：凯撒、克拉苏与庞培结成前三头同盟。凯撒出任高卢、山南高卢与伊利里亚的总督，统率四个军团。庞培出任西班牙总督，克拉苏出任叙利亚总督。<br>公元前 53 年：克拉苏在帕提亚作战时阵亡，前三头同盟随之终结。庞培在罗马遥控治理西班牙，凯撒则在高卢作战。<br>公元前 52 年：凯撒统率十个军团，在阿莱西亚击败维钦托利，高卢战争结束。加图、庞培与西庇阿领导元老院中反对凯撒“民粹政策”的派系。元老院要求凯撒解散军队、返回罗马，就“战争罪行”的指控作出答辩。凯撒拒绝解散，声称自己作为高卢总督的任期将持续到公元前 49 年。<br>公元前 50 年：凯撒此时拥有九个老兵军团、3000 名骑兵和 900 人的卫队。庞培在西班牙有七个军团，在意大利有两个，在叙利亚和非洲有两个。庞培拥有海上优势。元老院宣布凯撒为公敌。<br>公元前 49 年：1 月，凯撒率第十三军团渡过卢比孔河。庞培从罗马撤退至布林迪西乌姆。凯撒围攻布林迪西乌姆，但庞培乘船逃往希腊。凯撒随即进军西班牙，在伊莱尔达迫使庞培的五个军团投降。<br>公元前 48 年：凯撒与安东尼在布林迪西乌姆集结五个军团，海运至希腊。7 月爆发都拉基乌姆之战，以庞培获胜告终。凯撒撤退，但随后在色萨利的法萨卢斯取得决定性胜利。庞培逃往埃及，奉托勒密十三世之命被杀。凯撒由此卷入托勒密十三世与其姐克利奥帕特拉七世之间的内战。凯撒支持克利奥帕特拉，击败托勒密十三世，后者溺死于尼罗河。<br>公元前 47 年：凯撒进攻叙利亚和本都，击败法尔纳克二世——这位小国王借罗马内战之机扩张势力。法尔纳克在泽拉之战中被击溃，据说著名的“Veni, Vidi, Vici”（我来，我见，我征服）一语即源于此。<br>公元前 46 年：塔普苏斯之战。凯撒率 10 个军团入侵非洲，击败西庇阿的 14 个军团。西庇阿与加图自尽。庞培之子塞克斯图斯·庞培逃往西班牙继续作战。<br>公元前 45 年：蒙达之战。凯撒率 8 个军团由海路入侵西班牙。他击败塞克斯图斯（13 个军团），后者被杀，战争结束。<br>公元前 44 年：3 月 15 日（Ides of March），凯撒在布鲁图斯与卡西乌斯策划的阴谋中遇刺。刺客逃离罗马；安东尼与屋大维接管指挥权。<br>公元前 42 年：腓立比之战。屋大维与安东尼击败布鲁图斯和卡西乌斯，二人双双自杀。十一年后，两位胜利者为争夺霸权再战，屋大维在亚克兴获胜，成为奥古斯都——罗马帝国的第一位皇帝。</p>
+<p style="top:100.9pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.5 被消灭的算子</span></b></p>
+<p style="top:100.9pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">若双方都有相邻的友方海域和友方目的地，则双方都可以进行海上撤退。例如：在乌提卡发生战斗时，若一方在 Mare Internum（内海）海域有战舰，另一方在 Mare Hispanum 海域有战舰，则双方都能经由各自的友方海域实施海上撤退。</p>
+<p style="top:115.0pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">被消灭的算子会归还其所属玩家的征募池，但须正面朝上放置（置于直立算子之前），且本年内不能再次征募。</p>
+<p style="top:177.8pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.51 将领</span></b></p>
+<p style="top:191.9pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">将领被永久消灭。将该算子作为“战利品”交给敌方玩家，敌方计 1 VP。当玩家损失一名将领时，第三名将领加入征募池，可在任意友方城市以正常费用建造并部署。</p>
+<p style="top:219.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.7 重整</span></b></p>
+<p style="top:234.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">战斗结束后，胜方可以进行重整。所有获胜的算子（包括预备队中的算子）都可以移动到当前为友方或空置的任意相邻城市。适用道路限制（6.11）。重整不能使用两栖移动。</p>
+<p style="top:297.8pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.52 克利奥帕特拉</span></b></p>
+<p style="top:311.9pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">克利奥帕特拉可以为任一方作战。若她在战斗中被消灭，便立即以 I 级兵力加入另一方，并在其下一个战斗行动中为该方作战。每个冬季回合，她都必须返回亚历山大。见 8.1。</p>
+<p style="top:339.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.8 战舰战斗</span></b></p>
+<p style="top:354.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">当敌方战舰占据同一海域时，即发生战舰战斗。战舰的战斗评级为 D2 或 D3，防守方先手。与陆战相同，若第 4 轮时仍有防守方舰船留存，进攻方必须撤退。</p>
+<p style="top:404.6pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.6 撤退</span></b></p>
+<p style="top:418.7pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">每个算子都可以在其战斗行动中撤退（代替开火），但任何算子都不能在第 1 战斗轮撤退。应当撤退而无法撤退的算子将被消灭。</p>
+<p style="top:429.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.81 海岸战斗</span></b></p>
+<p style="top:444.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">战舰也可以作为进攻方或防守方，参与港口内的陆上战斗。战舰只能从相邻海域发起进攻。</p>
+<p style="top:482.6pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.61 撤退限制</span></b></p>
+<p style="top:496.7pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">每个战斗轮中，所有撤退的算子都适用道路限制（6.11）。算子绝不能撤退到敌方或争夺中的城市/海域。跨海峡撤退每轮限一（1）个算子。</p>
+<p style="top:506.8pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.82 战舰撤退</span></b></p>
+<p style="top:520.9pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">战舰可以在其正常的“D”战斗行动中撤退，从第 2 轮开始。进攻方战舰撤退至：</p>
+<p style="top:568.5pt;left:288.8pt;font-size:11.0pt">•其出发的海域或港口，前提是</p>
+<p style="top:582.0pt;left:295.0pt;font-size:11.0pt">这些地点仍为友方或空置，</p>
+<p style="top:595.5pt;left:295.0pt;font-size:11.0pt">或</p>
+<p style="top:576.4pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.62 进攻方撤退</span></b></p>
+<p style="top:590.5pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">进攻方算子可以从第 2 轮起在其战斗行动中撤退，并必须在第 4 轮撤退。算子可以经由用于发起或增援该战斗的道路，撤退至任意相邻的空置城市，或撤退至任意相邻的友方城市。</p>
+<p style="top:612.8pt;left:288.8pt;font-size:11.0pt">•相邻的友方海域，或</p>
+<p style="top:630.0pt;left:288.8pt;font-size:11.0pt">•同一海域上的友方港口。</p>
+<p style="top:647.3pt;left:288.8pt;font-size:11.0pt">防守方战舰撤退至：</p>
+<p style="top:664.5pt;left:288.8pt;font-size:11.0pt">•相邻的友方海域，或</p>
+<p style="top:679.5pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.63 防守方撤退</span></b></p>
+<p style="top:681.8pt;left:288.8pt;font-size:11.0pt">•相邻的空置海域，但进攻方</p>
+<p style="top:695.3pt;left:295.0pt;font-size:11.0pt">来向的海域除外，或</p>
+<p style="top:693.6pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">防守方算子可以从第 2 轮起在其战斗行动中撤退。撤退可前往任意相邻城市（友方或空置），但不得沿进攻方进入战斗所用的道路撤退。</p>
+<p style="top:712.5pt;left:288.8pt;font-size:11.0pt">•同一海域上的友方港口。</p>
+<p style="top:729.4pt;left:301.2pt;font-size:11.0pt">若无法撤退，战舰必须赢得</p>
+<p style="top:742.5pt;left:282.5pt;font-size:11.0pt">战斗，否则就会被消灭。</p>
+<p style="top:765.9pt;left:282.5pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.83 战舰重整</span></b></p>
+<p style="top:769.5pt;left:61.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">7.64 两栖撤退</span></b></p>
+<p style="top:780.0pt;left:301.2pt;font-size:10.2pt;width:193.8pt;white-space:normal;line-height:1.15em">赢得海战的战舰可以重整至任意相邻的友方或空置海域，或重整至同一海域上的任意友方或空置港口。</p>
+<p style="top:783.6pt;left:80.0pt;font-size:10.2pt;width:190.0pt;white-space:normal;line-height:1.15em">只要相邻海域为友方，玩家就可以经海路撤退陆上算子。每个战斗轮最多一（1）个算子可进行海上撤退。目的港口必须为友方。每个算子只能跨一（1）片相邻海域进行海上撤退，且只能前往该海域上的友方港口。</p>
+<p style="top:929.6pt;left:380.1pt;font-size:14.6pt">7</p>
+<p style="top:932.5pt;left:68.8pt;font-size:11.0pt"><b>版权所有 © 2023 Columbia Games, Inc.</b></p>
+<p style="top:932.5pt;left:646.7pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+
+<div id="page8" style="background-image:url('rules8.jpg');width:765.0pt;height:990.0pt">
+<p style="top:55.9pt;left:294.4pt;font-size:24.6pt"><b><span style="color:#ffffff">尤利乌斯·凯撒</span></b></p>
+<p style="top:100.7pt;left:62.2pt;font-size:17.1pt"><b><span style="color:#9d0a0e">8.0 冬季回合</span></b></p>
+<p style="top:100.7pt;left:282.8pt;font-size:17.1pt"><b><span style="color:#9d0a0e">游戏制作人员</span></b></p>
+<p style="top:101.4pt;left:505.3pt;font-size:14.6pt"><b><span style="color:#9d0a0e">索引</span></b></p>
+<p style="top:118.7pt;left:282.5pt;font-size:11.0pt"><b>游戏设计：</b> </p>
+<p style="top:118.7pt;left:365.0pt;font-size:11.0pt"><i>Justin Thompson</i></p>
+<p style="top:131.9pt;left:365.0pt;font-size:11.0pt"><i>Grant Dalgliesh</i></p>
+<p style="top:120.6pt;left:517.5pt;font-size:11.0pt"><b>两栖移动</b></p>
+<p style="top:133.1pt;left:517.5pt;font-size:11.0pt"><b>弩炮</b></p>
+<p style="top:145.6pt;left:517.5pt;font-size:11.0pt"><b>战斗</b></p>
+<p style="top:158.1pt;left:517.5pt;font-size:11.0pt">击溃</p>
+<p style="top:170.6pt;left:517.5pt;font-size:11.0pt">命中</p>
+<p style="top:183.1pt;left:517.5pt;font-size:11.0pt">预备队</p>
+<p style="top:195.6pt;left:517.5pt;font-size:11.0pt">撤退</p>
+<p style="top:208.1pt;left:517.5pt;font-size:11.0pt">流程</p>
+<p style="top:220.6pt;left:517.5pt;font-size:11.0pt">回合</p>
+<p style="top:233.1pt;left:517.5pt;font-size:11.0pt"><b>骑兵</b></p>
+<p style="top:245.6pt;left:517.5pt;font-size:11.0pt"><b>城市</b></p>
+<p style="top:258.1pt;left:517.5pt;font-size:11.0pt">控制</p>
+<p style="top:270.6pt;left:517.5pt;font-size:11.0pt">胜利</p>
+<p style="top:283.1pt;left:517.5pt;font-size:11.0pt"><b>克利奥帕特拉</b></p>
+<p style="top:295.6pt;left:517.5pt;font-size:11.0pt"><b>战斗评级</b></p>
+<p style="top:308.1pt;left:517.5pt;font-size:11.0pt"><b>部署</b></p>
+<p style="top:320.6pt;left:517.5pt;font-size:11.0pt">历史剧本</p>
+<p style="top:333.1pt;left:517.5pt;font-size:11.0pt">自由部署</p>
+<p style="top:345.6pt;left:517.5pt;font-size:11.0pt"><b>解散</b></p>
+<p style="top:358.1pt;left:517.5pt;font-size:11.0pt"><b>击溃</b></p>
+<p style="top:370.6pt;left:517.5pt;font-size:11.0pt"><b>消灭</b></p>
+<p style="top:383.1pt;left:517.5pt;font-size:11.0pt"><b>骑兵</b></p>
+<p style="top:395.6pt;left:517.5pt;font-size:11.0pt"><b>战象</b></p>
+<p style="top:408.1pt;left:517.5pt;font-size:11.0pt"><b>友方</b></p>
+<p style="top:420.6pt;left:517.5pt;font-size:11.0pt"><b>游戏回合</b></p>
+<p style="top:433.1pt;left:517.5pt;font-size:11.0pt"><b>岛屿</b></p>
+<p style="top:445.6pt;left:517.5pt;font-size:11.0pt"><b>将领</b></p>
+<p style="top:458.1pt;left:517.5pt;font-size:11.0pt"><b>征募</b></p>
+<p style="top:470.6pt;left:517.5pt;font-size:11.0pt">征募池</p>
+<p style="top:483.1pt;left:517.5pt;font-size:11.0pt"><b>移动</b></p>
+<p style="top:495.6pt;left:517.5pt;font-size:11.0pt">集群移动</p>
+<p style="top:508.1pt;left:517.5pt;font-size:11.0pt">战舰移动</p>
+<p style="top:520.6pt;left:517.5pt;font-size:11.0pt">两栖移动</p>
+<p style="top:533.1pt;left:517.5pt;font-size:11.0pt"><b>战舰</b></p>
+<p style="top:545.6pt;left:517.5pt;font-size:11.0pt">战舰移动</p>
+<p style="top:558.1pt;left:517.5pt;font-size:11.0pt">战舰战斗</p>
+<p style="top:570.6pt;left:517.5pt;font-size:11.0pt">战舰越冬</p>
+<p style="top:583.1pt;left:517.5pt;font-size:11.0pt"><b>牵制</b></p>
+<p style="top:595.6pt;left:517.5pt;font-size:11.0pt"><b>港口</b></p>
+<p style="top:608.1pt;left:517.5pt;font-size:11.0pt"><b>重整</b></p>
+<p style="top:620.6pt;left:517.5pt;font-size:11.0pt">战舰重整</p>
+<p style="top:633.1pt;left:517.5pt;font-size:11.0pt"><b>预备队</b></p>
+<p style="top:645.6pt;left:517.5pt;font-size:11.0pt"><b>撤退</b></p>
+<p style="top:658.1pt;left:517.5pt;font-size:11.0pt">进攻方撤退</p>
+<p style="top:670.6pt;left:517.5pt;font-size:11.0pt">防守方撤退</p>
+<p style="top:683.1pt;left:517.5pt;font-size:11.0pt">战舰撤退</p>
+<p style="top:695.6pt;left:517.5pt;font-size:11.0pt">撤退限制</p>
+<p style="top:708.1pt;left:517.5pt;font-size:11.0pt">海上撤退</p>
+<p style="top:720.6pt;left:517.5pt;font-size:11.0pt"><b>道路</b></p>
+<p style="top:733.1pt;left:517.5pt;font-size:11.0pt">主要与次要道路</p>
+<p style="top:745.6pt;left:517.5pt;font-size:11.0pt"><b>海上移动</b></p>
+<p style="top:758.1pt;left:517.5pt;font-size:11.0pt"><b>海域</b></p>
+<p style="top:770.6pt;left:517.5pt;font-size:11.0pt"><b>海峡</b></p>
+<p style="top:783.1pt;left:517.5pt;font-size:11.0pt"><b>补给（冬季）</b></p>
+<p style="top:795.6pt;left:517.5pt;font-size:11.0pt"><b>胜利</b></p>
+<p style="top:808.1pt;left:517.5pt;font-size:11.0pt"><b>冬季</b></p>
+<p style="top:120.6pt;left:666.3pt;font-size:11.0pt"><b>6.3</b></p>
+<p style="top:133.1pt;left:636.4pt;font-size:11.0pt"><b>3.25, 7.42</b></p>
+<p style="top:145.6pt;left:647.2pt;font-size:11.0pt"><b>2.3, 7.0</b></p>
+<p style="top:158.1pt;left:661.1pt;font-size:11.0pt">7.31</p>
+<p style="top:170.6pt;left:666.5pt;font-size:11.0pt">7.4</p>
+<p style="top:183.1pt;left:666.5pt;font-size:11.0pt">7.3</p>
+<p style="top:195.6pt;left:666.5pt;font-size:11.0pt">7.6</p>
+<p style="top:208.1pt;left:666.5pt;font-size:11.0pt">7.1</p>
+<p style="top:220.6pt;left:666.5pt;font-size:11.0pt">7.2</p>
+<p style="top:233.1pt;left:660.9pt;font-size:11.0pt"><b>3.24</b></p>
+<p style="top:245.6pt;left:666.3pt;font-size:11.0pt"><b>4.2</b></p>
+<p style="top:258.1pt;left:661.1pt;font-size:11.0pt">4.21</p>
+<p style="top:270.6pt;left:666.5pt;font-size:11.0pt">1.2</p>
+<p style="top:122.5pt;left:81.0pt;font-size:10.2pt;width:189.0pt;white-space:normal;line-height:1.15em">当全部五（5）张卡牌均已打出后，一年结束。此时进行冬季回合，玩家在此判定任一方是否获胜。按给定顺序严格执行冬季事件。</p>
+<p style="top:131.9pt;left:282.5pt;font-size:11.0pt"></p>
+<p style="top:152.5pt;left:282.5pt;font-size:11.0pt"><b>开发：</b> </p>
+<p style="top:152.5pt;left:365.0pt;font-size:11.0pt"><i>Tom Dalgliesh</i></p>
+<p style="top:173.1pt;left:282.5pt;font-size:11.0pt"><b>美术/图形：</b> </p>
+<p style="top:173.1pt;left:365.0pt;font-size:11.0pt"><i>Karim Chakroun</i></p>
+<p style="top:186.2pt;left:365.0pt;font-size:11.0pt"><i>Mark Churms</i></p>
+<p style="top:186.2pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:198.4pt;left:62.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">8.1 克利奥帕特拉归乡</span></b></p>
+<p style="top:206.9pt;left:282.5pt;font-size:11.0pt">贡献者：</p>
+<p style="top:206.9pt;left:365.0pt;font-size:11.0pt"><i>Mark Adams</i></p>
+<p style="top:220.4pt;left:365.0pt;font-size:11.0pt"><i>Bill Alderman</i></p>
+<p style="top:233.9pt;left:365.0pt;font-size:11.0pt"><i>Tor Andersson</i></p>
+<p style="top:247.0pt;left:365.0pt;font-size:11.0pt"><i>Clayton Baisch</i></p>
+<p style="top:260.1pt;left:365.0pt;font-size:11.0pt"><i>Kevin Duke</i></p>
+<p style="top:273.2pt;left:365.0pt;font-size:11.0pt"><i>Stan Hilinski</i></p>
+<p style="top:286.7pt;left:365.0pt;font-size:11.0pt"><i>Steve Koleszar</i></p>
+<p style="top:300.2pt;left:365.0pt;font-size:11.0pt"><i>Gerald Lientz</i></p>
+<p style="top:313.7pt;left:365.0pt;font-size:11.0pt"><i>Stuart Pierce</i></p>
+<p style="top:327.2pt;left:365.0pt;font-size:11.0pt"><i>Dave Platnick</i></p>
+<p style="top:340.7pt;left:365.0pt;font-size:11.0pt"><i>Bill Powers</i></p>
+<p style="top:354.2pt;left:365.0pt;font-size:11.0pt"><i>Bruce Reiff</i></p>
+<p style="top:367.7pt;left:365.0pt;font-size:11.0pt"><i>George Seary</i></p>
+<p style="top:212.5pt;left:81.0pt;font-size:10.2pt;width:189.0pt;white-space:normal;line-height:1.15em">将克利奥帕特拉移动至 Alexandria。若该地已被敌方占据，她立即以其当前兵力加入该方。</p>
+<p style="top:220.4pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:233.9pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:247.0pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:260.1pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:273.2pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:286.7pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:300.2pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:313.7pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:327.2pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:340.7pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:354.2pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:367.7pt;left:282.5pt;font-size:11.0pt"><i></i></p>
+<p style="top:262.1pt;left:62.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">8.2 胜利</span></b></p>
+<p style="top:276.2pt;left:81.0pt;font-size:10.2pt;width:189.0pt;white-space:normal;line-height:1.15em">判定是否有一名玩家获胜。参见：1.2。</p>
+<p style="top:283.1pt;left:617.3pt;font-size:11.0pt"><b>3.27, 7.52, 8.1</b></p>
+<p style="top:295.6pt;left:660.9pt;font-size:11.0pt"><b>3.12</b></p>
+<p style="top:308.1pt;left:666.3pt;font-size:11.0pt"><b>5.0</b></p>
+<p style="top:320.6pt;left:666.5pt;font-size:11.0pt">5.1</p>
+<p style="top:333.1pt;left:666.5pt;font-size:11.0pt">5.3</p>
+<p style="top:345.6pt;left:663.7pt;font-size:11.0pt"><b>8.5</b></p>
+<p style="top:358.1pt;left:660.9pt;font-size:11.0pt"><b>7.31</b></p>
+<p style="top:370.6pt;left:666.3pt;font-size:11.0pt"><b>7.5</b></p>
+<p style="top:383.1pt;left:660.9pt;font-size:11.0pt"><b>3.24</b></p>
+<p style="top:395.6pt;left:660.9pt;font-size:11.0pt"><b>7.41</b></p>
+<p style="top:408.1pt;left:660.9pt;font-size:11.0pt"><b>4.21</b></p>
+<p style="top:420.6pt;left:666.3pt;font-size:11.0pt"><b>2.0</b></p>
+<p style="top:433.1pt;left:660.9pt;font-size:11.0pt"><b>4.41</b></p>
+<p style="top:312.8pt;left:62.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">8.3 战舰入港</span></b></p>
+<p style="top:326.9pt;left:81.0pt;font-size:10.2pt;width:189.0pt;white-space:normal;line-height:1.15em">将所有战舰移动到同一海域的友方港口（凯撒优先）。无法移动到友方港口的战舰被解散，但可在下一年重建。</p>
+<p style="top:389.6pt;left:62.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">8.4 冬季补给</span></b></p>
+<p style="top:403.7pt;left:81.0pt;font-size:10.2pt;width:189.0pt;white-space:normal;line-height:1.15em">冬季时，所有城市最多可补给三（3）个算子而不受惩罚。若城市有数值，则该上限加上城市数值。因此，Genua 可支持 3 个算子，Massilia 可支持 3+1=4 个，罗马可支持 3+2=5 个。每超出上限的算子（由拥有者选择）被解散至友方征募池，但可在下一年重建。</p>
+<p style="top:445.6pt;left:617.3pt;font-size:11.0pt"><b>1.2, 3.21, 7.51</b></p>
+<p style="top:458.1pt;left:647.2pt;font-size:11.0pt"><b>2.3, 6.4</b></p>
+<p style="top:470.6pt;left:666.5pt;font-size:11.0pt">5.2</p>
+<p style="top:483.1pt;left:666.3pt;font-size:11.0pt"><b>6.0</b></p>
+<p style="top:495.6pt;left:666.5pt;font-size:11.0pt">6.1</p>
+<p style="top:508.1pt;left:666.5pt;font-size:11.0pt">6.2</p>
+<p style="top:520.6pt;left:666.5pt;font-size:11.0pt">6.3</p>
+<p style="top:533.1pt;left:660.9pt;font-size:11.0pt"><b>3.26</b></p>
+<p style="top:545.6pt;left:666.5pt;font-size:11.0pt">6.2</p>
+<p style="top:558.1pt;left:666.5pt;font-size:11.0pt">7.8</p>
+<p style="top:570.6pt;left:666.5pt;font-size:11.0pt">8.3</p>
+<p style="top:583.1pt;left:660.9pt;font-size:11.0pt"><b>6.13</b></p>
+<p style="top:595.6pt;left:641.8pt;font-size:11.0pt"><b>4.42, 6.3</b></p>
+<p style="top:608.1pt;left:666.3pt;font-size:11.0pt"><b>7.7</b></p>
+<p style="top:620.6pt;left:661.1pt;font-size:11.0pt">7.83</p>
+<p style="top:633.1pt;left:666.3pt;font-size:11.0pt"><b>7.3</b></p>
+<p style="top:645.6pt;left:666.3pt;font-size:11.0pt"><b>7.6</b></p>
+<p style="top:658.1pt;left:661.1pt;font-size:11.0pt">7.62</p>
+<p style="top:670.6pt;left:661.1pt;font-size:11.0pt">7.63</p>
+<p style="top:683.1pt;left:661.1pt;font-size:11.0pt">7.82</p>
+<p style="top:695.6pt;left:661.1pt;font-size:11.0pt">7.61</p>
+<p style="top:708.1pt;left:661.1pt;font-size:11.0pt">7.64</p>
+<p style="top:720.6pt;left:666.3pt;font-size:11.0pt"><b>4.3</b></p>
+<p style="top:733.1pt;left:661.1pt;font-size:11.0pt">4.31</p>
+<p style="top:745.6pt;left:666.3pt;font-size:11.0pt"><b>6.2</b></p>
+<p style="top:758.1pt;left:666.3pt;font-size:11.0pt"><b>4.4</b></p>
+<p style="top:770.6pt;left:660.9pt;font-size:11.0pt"><b>4.32</b></p>
+<p style="top:783.1pt;left:666.3pt;font-size:11.0pt"><b>8.4</b></p>
+<p style="top:795.6pt;left:666.3pt;font-size:11.0pt"><b>1.2</b></p>
+<p style="top:808.1pt;left:666.3pt;font-size:11.0pt"><b>8.0</b></p>
+<p style="top:535.9pt;left:62.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">8.5 解散</span></b></p>
+<p style="top:550.0pt;left:81.0pt;font-size:10.2pt;width:189.0pt;white-space:normal;line-height:1.15em">玩家不能在地图上合并算子。玩家可将任意算子（克利奥帕特拉除外）解散至自己的征募池。被解散算子上的兵力等级视为损失，但可在下一年重建。</p>
+<p style="top:625.9pt;left:62.2pt;font-size:12.2pt"><b><span style="color:#9d0a0e">8.6 年度重置</span></b></p>
+<p style="top:640.0pt;left:81.0pt;font-size:10.2pt;width:189.0pt;white-space:normal;line-height:1.15em">征募池中所有正面朝上的算子立起，可在下一年被征募。洗混全部 27 张卡牌，向每名玩家发六（6）张。查看你的卡牌并弃掉一（1）张。弃牌不公开。</p>
+<p style="top:799.0pt;left:344.8pt;font-size:11.0pt"><b>COLUMBIA GAMES, INC</b></p>
+<p style="top:812.2pt;left:344.8pt;font-size:11.0pt"><b>POB 1600, BLAINE</b></p>
+<p style="top:825.3pt;left:344.8pt;font-size:11.0pt"><b>WA 98231 USA</b></p>
+<p style="top:838.4pt;left:344.6pt;font-size:11.0pt">800/636-3631 (toll free)</p>
+<p style="top:872.2pt;left:301.2pt;font-size:11.0pt">规则更新请见：</p>
+<p style="top:889.0pt;left:301.2pt;font-size:11.0pt">www.columbiagames.com</p>
+<p style="top:929.6pt;left:380.1pt;font-size:14.6pt">8</p>
+<p style="top:932.5pt;left:68.8pt;font-size:11.0pt"><b>版权所有 © 2023 Columbia Games, Inc.</b></p>
+<p style="top:932.5pt;left:646.7pt;font-size:11.0pt"><b>版本 2.0</b></p>
+</div>
+</body>
+</html>

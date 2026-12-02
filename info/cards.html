@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julius Caesar - 卡牌</title>
+<style>
+body { background-color: slategray; margin: 40px; text-align: center; color: white; }
+img { margin: 12px; box-shadow: 1px 1px 10px rgba(0,0,0,0.5); width: 225px; height: 350px; border-radius: 12px; }
+</style>
+<body>
+<div class="list">
+<img src="../cards/card_back.jpg">
+<img src="../cards/card_apollo.jpg">
+<img src="../cards/card_jupiter.jpg">
+<img src="../cards/card_mars.jpg">
+<img src="../cards/card_mercury.jpg">
+<img src="../cards/card_neptune.jpg">
+<img src="../cards/card_pluto.jpg">
+<img src="../cards/card_vulcan.jpg">
+<img src="../cards/card_41.jpg">
+<img src="../cards/card_32.jpg">
+<img src="../cards/card_32.jpg">
+<img src="../cards/card_31.jpg">
+<img src="../cards/card_31.jpg">
+<img src="../cards/card_31.jpg">
+<img src="../cards/card_23.jpg">
+<img src="../cards/card_23.jpg">
+<img src="../cards/card_23.jpg">
+<img src="../cards/card_23.jpg">
+<img src="../cards/card_22.jpg">
+<img src="../cards/card_22.jpg">
+<img src="../cards/card_22.jpg">
+<img src="../cards/card_22.jpg">
+<img src="../cards/card_21.jpg">
+<img src="../cards/card_21.jpg">
+<img src="../cards/card_21.jpg">
+<img src="../cards/card_13.jpg">
+<img src="../cards/card_13.jpg">
+<img src="../cards/card_12.jpg">
+</div>
+<script>
+/* 与游戏内保持同一语言偏好：中文界面时，7 张神祇/事件牌换成汉化卡图 */
+(function () {
+	if (localStorage.getItem("julius-caesar/ui-locale") === "en")
+		return
+	var gods = { apollo: 1, jupiter: 1, mars: 1, mercury: 1, neptune: 1, pluto: 1, vulcan: 1 }
+	document.querySelectorAll("img[src^='../cards/card_']").forEach(function (img) {
+		var m = /\/card_([a-z]+)\.jpg$/.exec(img.getAttribute("src"))
+		if (m && gods[m[1]])
+			img.src = "../cards_cn/card_" + m[1] + ".png"
+	})
+})()
+</script>
+</body>
+</html>
